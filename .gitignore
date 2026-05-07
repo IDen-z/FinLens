@@ -1,0 +1,7 @@
+backend/config.json
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+.env
